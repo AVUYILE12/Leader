@@ -1,0 +1,2 @@
+# Leader
+Being smart enough 
